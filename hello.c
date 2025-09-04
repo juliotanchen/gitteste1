@@ -3,6 +3,6 @@
   int main(){
     int ret;
     ret = soma(2, 3);
-    printf("resultado é: %d", ret);
+    printf("O resultado é: %d", ret);
     return 0;
   }
